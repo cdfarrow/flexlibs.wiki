@@ -37,9 +37,9 @@ Initialise the library and instantiate a `FLExProject` object as shown in this e
 import flexlibs
 flexlibs.FLExInitialize()
 p = flexlibs.FLExProject()
-p.OpenProject("Demo Eng-Chns")
+p.OpenProject("Sena3")
 
-for le in p.LexiconAllEntries():
+for entry in p.LexiconAllEntries():
     # process lexical entry
 
 p.CloseProject()
