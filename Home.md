@@ -1,13 +1,13 @@
 # flexlibs
 
-flexlibs is a library for accessing [Fieldworks Language Explorer](https://software.sil.org/fieldworks/) (aka "FLEx") projects.
+flexlibs is a library for accessing [FieldWorks Language Explorer](https://software.sil.org/fieldworks/) (aka "FLEx") projects.
 
 flexlibs handles the necessary initialisation of the FLEx engine, and 
 provides a class (FLExProject) for opening a FLEx project and working 
 with its contents.
 
 For the GUI application that runs Python scripts/plugins
-on FLEx databases see [FLExTools](https://github.com/cdfarrow/flextools/wiki/), which is built on flexlibs.
+on FLEx projects see [FLExTools](https://github.com/cdfarrow/flextools/wiki/), which is built on flexlibs.
 
 ## Requirements
 
@@ -21,8 +21,8 @@ FieldWorks Language Explorer 9.0.17 - 9.1.24.
 ### 32-bit vs 64-bit
 
 The Python architecture must match that of FieldWorks. I.e. Install 
-32-bit Python for 32-bit Fieldworks, and 64-bit Python for 64-bit 
-Fieldworks.
+32-bit Python for 32-bit FieldWorks, and 64-bit Python for 64-bit 
+FieldWorks.
 
 ## Installation
 
