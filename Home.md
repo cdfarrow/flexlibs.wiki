@@ -50,7 +50,7 @@ flexlibs.FLExCleanup()
 
 + The `FLExProject` API is documented at the path given by `flexlibs.APIHelpFile`.
 + The help file [`FLExTools Programming.pdf`](https://github.com/cdfarrow/flextools/blob/main/flextoolslib/docs/FLExTools%20Programming.pdf) in the FLExTools project includes information on using the API. 
-+ Technical documentation for the FieldWorks data model ("Language and Culture Model" or "LCM") can be found [here](http://downloads.sil.org/FieldWorks/Documentation/).
++ Technical documentation for the FieldWorks data model ("Language and Culture Model" or "LCM") can be found [here](https://github.com/cdfarrow/flextools/wiki/Technical-documentation).
 
 ## Licence
 
